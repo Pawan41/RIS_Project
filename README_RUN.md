@@ -16,4 +16,4 @@ Files: ris_sim.py (channel simulator) | make_dataset.py | train_dnn.py (Stage 1)
        run_all.py (master) | make_figures.py (plots + tables, no torch needed)
 
 make_figures.py alone, on already finished runs:   python make_figures.py --runs runs --out figures
-The folder your_results/ holds the results and figures already produced for the paper.
+The folder my_results/ holds the results and figures already produced for the paper.

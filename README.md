@@ -23,7 +23,7 @@ The framework evaluates robustness under **multipath (Rician fading)**, **log-no
 | `run_all.py` | End-to-end master pipeline script |
 | `make_figures.py` | Generates figures and `results_report.txt` from finished JSON runs (no PyTorch required) |
 | `README_RUN.md` | Original quick-start notes for running on Google Colab |
-| `your_results/` | Saved outputs from a 3-seed run (raw JSONs, summary report, and PNG figures) |
+| `my_results/` | Saved outputs from a 3-seed run (raw JSONs, summary report, and PNG figures) |
 
 ---
 
@@ -54,7 +54,7 @@ python run_all.py --skip_sweep
 ### Regenerate figures from saved results (no PyTorch required)
 
 ```bash
-python make_figures.py --runs your_results --out figures
+python make_figures.py --runs my_results --out figures
 ```
 
 ### Sanity checks (no PyTorch or dataset required)
@@ -66,9 +66,9 @@ python stage2_lowbit.py --selftest
 
 ---
 
-## Key Results (`your_results/`, 3 training seeds)
+## Key Results (`my_results/`, 3 training seeds)
 
-Evaluated on blocked-LOS samples (`4,341` random test samples: `no-RIS = 0.847`, `optimal = 1.912 bit/s/Hz`; `6,660` unseen-region samples: `no-RIS = 0.194`, `optimal = 0.828 bit/s/Hz`). Full text tables are available in [`your_results/results_report.txt`](your_results/results_report.txt).
+Evaluated on blocked-LOS samples (`4,341` random test samples: `no-RIS = 0.847`, `optimal = 1.912 bit/s/Hz`; `6,660` unseen-region samples: `no-RIS = 0.194`, `optimal = 0.828 bit/s/Hz`). Full text tables are available in [`my_results/results_report.txt`](my_results/results_report.txt).
 
 ### Stage 1: Gap to Optimal Rate (%, lower is better)
 
@@ -82,7 +82,7 @@ Evaluated on blocked-LOS samples (`4,341` random test samples: `no-RIS = 0.847`,
 | 2-bit (vs. same-bit optimal) | **10.5 ± 0.0** | 21.9 ± 0.2 |
 | Share of RIS gain recovered | **80.6 ± 0.0%** | 59.1 ± 0.3% |
 
-![Stage 1 comparison](your_results/fig_stage1.png)
+![Stage 1 comparison](my_results/fig_stage1.png)
 
 ### Stage 2: Grouped DFT Pilot Refinement (circular network, gap to optimal rate %)
 
@@ -97,13 +97,13 @@ Evaluated on blocked-LOS samples (`4,341` random test samples: `no-RIS = 0.847`,
 
 | Random Positions | Unseen Region |
 | :---: | :---: |
-| ![Stage 2 random](your_results/fig_stage2_random.png) | ![Stage 2 unseen](your_results/fig_stage2_unseen.png) |
+| ![Stage 2 random](my_results/fig_stage2_random.png) | ![Stage 2 unseen](my_results/fig_stage2_unseen.png) |
 
 ### Low-Bit Hardware & Sensitivity Sweep
 
 | 1–3 Bit Phase Shifters (20 dB) | Channel-Imperfection Sensitivity (20 dB) |
 | :---: | :---: |
-| ![Low-bit results](your_results/fig_lowbit.png) | ![Sensitivity sweep](your_results/fig_sensitivity.png) |
+| ![Low-bit results](my_results/fig_lowbit.png) | ![Sensitivity sweep](my_results/fig_sensitivity.png) |
 
 ---
 
