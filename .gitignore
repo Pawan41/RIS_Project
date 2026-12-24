@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Generated datasets, checkpoints, and scratch outputs
+*.npz
+*.pt
+*.zip
+runs/
+figures/
+sweep_tmp/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/

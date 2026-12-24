@@ -1,0 +1,61 @@
+STAGE 1 (gap to optimal rate, %, mean+-std over training seeds)
+test                              circular           MAE
+random_oracle                    10.8+-0.0     22.8+-0.2
+random_no_oracle                 33.3+-0.0     41.8+-0.1
+unseen_oracle                    36.1+-2.7     43.9+-2.1
+unseen_no_oracle                 58.6+-1.3     63.4+-1.0
+noise_2m                         16.1+-0.0     25.8+-0.1
+bit2_vs_same_bit                 10.5+-0.0     21.9+-0.2
+random_share_gain_recovered      80.6+-0.0     59.1+-0.3
+
+STAGE 2, test_random, pilot gain 0 dB (circular network)
+K                 0           2           4           8          16          32          65
+gap %     33.3+-0.0   22.1+-0.0   30.1+-0.0   34.4+-0.0   37.4+-0.0   41.5+-0.0   45.5+-0.0
+       full 65-probe estimation baseline: 45.5+-0.0
+
+STAGE 2, test_random, pilot gain 10 dB (circular network)
+K                 0           2           4           8          16          32          65
+gap %     33.3+-0.0   13.3+-0.0   15.0+-0.0   17.0+-0.0   18.8+-0.0   24.0+-0.0   30.4+-0.0
+       full 65-probe estimation baseline: 30.4+-0.0
+
+STAGE 2, test_random, pilot gain 20 dB (circular network)
+K                 0           2           4           8          16          32          65
+gap %     33.3+-0.0   11.1+-0.0    9.4+-0.0    7.4+-0.0    5.5+-0.0    7.4+-0.0   11.7+-0.0
+       full 65-probe estimation baseline: 11.7+-0.0
+
+STAGE 2, test_holdout, pilot gain 0 dB (circular network)
+K                 0           2           4           8          16          32          65
+gap %     58.6+-1.3   53.0+-1.7   57.7+-1.6   61.7+-0.8   64.4+-0.1   67.9+-0.0   70.8+-0.0
+       full 65-probe estimation baseline: 70.8+-0.0
+
+STAGE 2, test_holdout, pilot gain 10 dB (circular network)
+K                 0           2           4           8          16          32          65
+gap %     58.6+-1.3   42.6+-2.5   37.7+-3.4   39.7+-1.9   42.3+-0.2   50.4+-0.0   58.3+-0.0
+       full 65-probe estimation baseline: 58.3+-0.0
+
+STAGE 2, test_holdout, pilot gain 20 dB (circular network)
+K                 0           2           4           8          16          32          65
+gap %     58.6+-1.3   37.2+-2.7   24.2+-4.1   18.7+-2.6   14.7+-0.4   20.5+-0.0   30.0+-0.0
+       full 65-probe estimation baseline: 30.0+-0.0
+
+LOW-BIT PHASE SHIFTERS, 20 dB, gap to continuous optimum (%)
+test_random  1bit   K0=43.3  best K=2 -> 27.5  65 probes=36.1
+test_random  2bit   K0=36.5  best K=16 -> 12.0  65 probes=19.5
+test_random  3bit   K0=34.1  best K=16 -> 6.9  65 probes=13.7
+test_random  cont   K0=33.3  best K=16 -> 5.4  65 probes=11.6
+test_holdout 1bit   K0=65.9  best K=4 -> 48.5  65 probes=57.9
+test_holdout 2bit   K0=61.4  best K=16 -> 25.3  65 probes=40.1
+test_holdout 3bit   K0=59.4  best K=16 -> 16.9  65 probes=32.7
+test_holdout cont   K0=58.7  best K=16 -> 14.5  65 probes=30.0
+
+SENSITIVITY (circular network, one seed)
+setting                                floor  bestK@20    gap    K65
+default (K=0dB, 4dB sh, 3 sc)           10.8        16    5.4   11.6
+Rician K=-6 dB (more multipath)         25.6        16    6.6   11.7
+Rician K=6 dB                            2.9         4    2.9   11.4
+Rician K=10 dB (little multipath)        1.1         2    1.3   11.1
+shadowing 0 dB                          11.6        16    6.1   14.0
+shadowing 8 dB                           9.2        16    4.1    7.7
+1 scatterer                             10.8        16    5.3   11.7
+5 scatterers                            11.1        16    5.5   11.7
+static room (fixed scatterers)           6.5         8    5.4   13.1

@@ -1,0 +1,83 @@
+{
+  "loss": "mae",
+  "train_pos_noise": 0.0,
+  "test_random": {
+    "noRIS": 0.8469121536532924,
+    "pred": 1.475285202805393,
+    "optimal": 1.9122992533149428,
+    "gap_to_optimal_pct": 22.852806628041726,
+    "share_of_RIS_gain_recovered_pct": 58.980726287343046,
+    "pred_no_oracle": 1.1115045597875155,
+    "gap_no_oracle_pct": 41.87601350255518
+  },
+  "test_holdout": {
+    "noRIS": 0.19407292194627992,
+    "pred": 0.46342979416013275,
+    "optimal": 0.8281628120184525,
+    "gap_to_optimal_pct": 44.041221431975266,
+    "share_of_RIS_gain_recovered_pct": 42.479288257252364,
+    "pred_no_oracle": 0.3033317992878047,
+    "gap_no_oracle_pct": 63.37292681030865
+  },
+  "test_random_pos_noise": {
+    "0.5": {
+      "noRIS": 0.8469121536532924,
+      "pred": 1.4710112453585218,
+      "optimal": 1.9122992533149428,
+      "gap_to_optimal_pct": 23.076304986860958,
+      "share_of_RIS_gain_recovered_pct": 58.5795615418502,
+      "pred_no_oracle": 1.107086610399245,
+      "gap_no_oracle_pct": 42.10704164214223
+    },
+    "1.0": {
+      "noRIS": 0.8469121536532924,
+      "pred": 1.456663067719951,
+      "optimal": 1.9122992533149428,
+      "gap_to_optimal_pct": 23.826615254132065,
+      "share_of_RIS_gain_recovered_pct": 57.232804326268415,
+      "pred_no_oracle": 1.0960414903936917,
+      "gap_no_oracle_pct": 42.684624883175594
+    },
+    "2.0": {
+      "noRIS": 0.8469121536532924,
+      "pred": 1.4170325029164246,
+      "optimal": 1.9122992533149428,
+      "gap_to_optimal_pct": 25.899019180182208,
+      "share_of_RIS_gain_recovered_pct": 53.51297659265755,
+      "pred_no_oracle": 1.0698542722802562,
+      "gap_no_oracle_pct": 44.05403493068987
+    }
+  },
+  "test_random_quantized": {
+    "1bit": {
+      "noRIS": 0.8469121536532924,
+      "pred": 1.2727016054388423,
+      "optimal": 1.9122992533149428,
+      "gap_to_optimal_pct": 33.44652500215996,
+      "share_of_RIS_gain_recovered_pct": 39.96570372597656,
+      "pred_no_oracle": 0.9420241671568197,
+      "gap_no_oracle_pct": 50.738663651944925,
+      "gap_vs_same_bit_optimal_pct": 17.72667664154547
+    },
+    "2bit": {
+      "noRIS": 0.8469121536532924,
+      "pred": 1.4140131507653881,
+      "optimal": 1.9122992533149428,
+      "gap_to_optimal_pct": 26.056910375600626,
+      "share_of_RIS_gain_recovered_pct": 53.229572358459926,
+      "pred_no_oracle": 1.089317973689676,
+      "gap_no_oracle_pct": 43.03621821734441,
+      "gap_vs_same_bit_optimal_pct": 21.99715729511101
+    },
+    "3bit": {
+      "noRIS": 0.8469121536532924,
+      "pred": 1.458517261496743,
+      "optimal": 1.9122992533149428,
+      "gap_to_optimal_pct": 23.729653767922326,
+      "share_of_RIS_gain_recovered_pct": 57.406843769526255,
+      "pred_no_oracle": 1.103609617970299,
+      "gap_no_oracle_pct": 42.28886425295581,
+      "gap_vs_same_bit_optimal_pct": 22.70642209477286
+    }
+  }
+}

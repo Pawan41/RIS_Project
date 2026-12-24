@@ -1,0 +1,299 @@
+[
+  {
+    "setting": "default (K=0dB, 4dB sh, 3 sc)",
+    "circular": {
+      "stage1_random_oracle": 10.793689790643992,
+      "stage1_random_no_oracle": 33.288808474174104,
+      "stage1_unseen_oracle": 36.02510374329576,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 13.272009301037306,
+        "K65": 30.411541394325138
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 5.444583536557282,
+        "K65": 11.64873596471775
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 22.587876934465715,
+      "stage1_random_no_oracle": 41.75625120377359,
+      "stage1_unseen_oracle": 41.686700328274405,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 21.186582783330305,
+        "K65": 30.492122062804242
+      },
+      "stage2_g20": {
+        "best_K": 32,
+        "best_gap": 7.897962798352044,
+        "K65": 11.666726223510507
+      }
+    }
+  },
+  {
+    "setting": "Rician K=-6 dB (more multipath)",
+    "circular": {
+      "stage1_random_oracle": 25.64380061600876,
+      "stage1_random_no_oracle": 43.273965819775526,
+      "stage1_unseen_oracle": 49.08117742525708,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 19.574364966994874,
+        "K65": 30.19903897411982
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 6.575634067679901,
+        "K65": 11.736271088803514
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 36.86194861007304,
+      "stage1_random_no_oracle": 48.93841839738183,
+      "stage1_unseen_oracle": 55.37051351144105,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 20.847278958270454,
+        "K65": 30.275905101268098
+      },
+      "stage2_g20": {
+        "best_K": 32,
+        "best_gap": 7.804108973401505,
+        "K65": 11.783031182152593
+      }
+    }
+  },
+  {
+    "setting": "Rician K=6 dB",
+    "circular": {
+      "stage1_random_oracle": 2.8584030634572763,
+      "stage1_random_no_oracle": 27.807406311722087,
+      "stage1_unseen_oracle": 29.17705072774622,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 4.868352402795538,
+        "K65": 30.58008887612355
+      },
+      "stage2_g20": {
+        "best_K": 4,
+        "best_gap": 2.8502856739712343,
+        "K65": 11.362342263450174
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 9.672411342228314,
+      "stage1_random_no_oracle": 33.525935620084134,
+      "stage1_unseen_oracle": 36.290476823499375,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 11.788979250392153,
+        "K65": 30.608775705505163
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 7.080419525812584,
+        "K65": 11.375127807742457
+      }
+    }
+  },
+  {
+    "setting": "Rician K=10 dB (little multipath)",
+    "circular": {
+      "stage1_random_oracle": 1.1394664183489749,
+      "stage1_random_no_oracle": 26.667630865456772,
+      "stage1_unseen_oracle": 37.74862203139281,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 2.965338401182953,
+        "K65": 30.592031352001275
+      },
+      "stage2_g20": {
+        "best_K": 2,
+        "best_gap": 1.3081842590817843,
+        "K65": 11.134116782696344
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 6.4466559734679105,
+      "stage1_random_no_oracle": 31.249147488975034,
+      "stage1_unseen_oracle": 33.798234659449484,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 8.355353121245743,
+        "K65": 30.618266982890685
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 6.478883271213082,
+        "K65": 11.147210403735594
+      }
+    }
+  },
+  {
+    "setting": "shadowing 0 dB",
+    "circular": {
+      "stage1_random_oracle": 11.611887236664838,
+      "stage1_random_no_oracle": 36.85822432424325,
+      "stage1_unseen_oracle": 38.03329240103484,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 14.210781426916974,
+        "K65": 35.5997475915949
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 6.050966993634174,
+        "K65": 14.015214467855545
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 24.074466448280113,
+      "stage1_random_no_oracle": 45.37708812247624,
+      "stage1_unseen_oracle": 44.30817087874319,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 25.109759867765263,
+        "K65": 35.67897424601256
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 8.914933042592649,
+        "K65": 14.03188507195586
+      }
+    }
+  },
+  {
+    "setting": "shadowing 8 dB",
+    "circular": {
+      "stage1_random_oracle": 9.174964348221309,
+      "stage1_random_no_oracle": 26.203213894802268,
+      "stage1_unseen_oracle": 30.989320997249983,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 11.164734758917996,
+        "K65": 20.75992168452767
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 4.070935684009482,
+        "K65": 7.6746030293259935
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 19.565941583333654,
+      "stage1_random_no_oracle": 34.427155931321266,
+      "stage1_unseen_oracle": 35.54354851904195,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 14.55122803607386,
+        "K65": 20.815340222670585
+      },
+      "stage2_g20": {
+        "best_K": 32,
+        "best_gap": 5.463728603577752,
+        "K65": 7.687613853837675
+      }
+    }
+  },
+  {
+    "setting": "1 scatterer",
+    "circular": {
+      "stage1_random_oracle": 10.761935404518452,
+      "stage1_random_no_oracle": 33.16776974720082,
+      "stage1_unseen_oracle": 38.803312371548365,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 13.244547883825966,
+        "K65": 30.711532482439022
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 5.347817152510807,
+        "K65": 11.681332240262336
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 20.81283049083291,
+      "stage1_random_no_oracle": 40.63640524422945,
+      "stage1_unseen_oracle": 45.19248552912498,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 21.377949350458767,
+        "K65": 30.708444807937767
+      },
+      "stage2_g20": {
+        "best_K": 32,
+        "best_gap": 7.983720311150176,
+        "K65": 11.691903725552725
+      }
+    }
+  },
+  {
+    "setting": "5 scatterers",
+    "circular": {
+      "stage1_random_oracle": 11.11571510388394,
+      "stage1_random_no_oracle": 33.21631314143909,
+      "stage1_unseen_oracle": 33.64264159845244,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 13.5852846374355,
+        "K65": 30.895764086413653
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 5.462856133465245,
+        "K65": 11.687331623370385
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 23.324990513624723,
+      "stage1_random_no_oracle": 42.487052582148166,
+      "stage1_unseen_oracle": 44.6024260939722,
+      "stage2_g10": {
+        "best_K": 16,
+        "best_gap": 21.301108070008013,
+        "K65": 30.904290766900857
+      },
+      "stage2_g20": {
+        "best_K": 32,
+        "best_gap": 7.850902403515671,
+        "K65": 11.70029623491624
+      }
+    }
+  },
+  {
+    "setting": "static room (fixed scatterers)",
+    "circular": {
+      "stage1_random_oracle": 6.487960220401036,
+      "stage1_random_no_oracle": 29.796730419016423,
+      "stage1_unseen_oracle": 35.64023781531871,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 9.154184845073628,
+        "K65": 32.19583774682505
+      },
+      "stage2_g20": {
+        "best_K": 8,
+        "best_gap": 5.410419027588383,
+        "K65": 13.101805768559075
+      }
+    },
+    "mae": {
+      "stage1_random_oracle": 17.257211868657226,
+      "stage1_random_no_oracle": 37.996618670128804,
+      "stage1_unseen_oracle": 46.62481878105236,
+      "stage2_g10": {
+        "best_K": 2,
+        "best_gap": 20.09389669891817,
+        "K65": 32.23356914141588
+      },
+      "stage2_g20": {
+        "best_K": 16,
+        "best_gap": 8.326234183621347,
+        "K65": 13.121715390679569
+      }
+    }
+  }
+]
